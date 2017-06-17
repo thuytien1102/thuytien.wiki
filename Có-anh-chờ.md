@@ -1,0 +1,1 @@
+Chờ mãi [đéo](http://genk.vn)thấy anh đâu đm [đéo](http://genk.vn) [đéo](http://genk.vn)
